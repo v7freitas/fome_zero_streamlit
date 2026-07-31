@@ -2,6 +2,10 @@
 
 Dashboard interativo para analisar a operação global do marketplace **Fome Zero**. O projeto transforma dados de restaurantes da base Zomato em indicadores e visualizações que apoiam decisões estratégicas sobre expansão geográfica, posicionamento de preço, experiência do cliente e oferta gastronômica.
 
+## Acesse o dashboard
+
+O aplicativo está disponível em: [Fome Zero App](https://fomezeroapp-jktkuxz9pw8vlyakjbq4hv.streamlit.app/)
+
 ## Objetivo de negócio
 
 O Fome Zero conecta clientes e restaurantes. Para apoiar a liderança na compreensão do negócio, este projeto organiza os dados disponíveis em uma visão analítica acessível, respondendo perguntas como:
